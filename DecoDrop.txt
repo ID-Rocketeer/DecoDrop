@@ -1,0 +1,11 @@
+## Title: DecoDrop
+## Author: @Q'warx
+## Version: 1.0.0
+## AddOnVersion: 10000
+## APIVersion: 101051 101052
+## Description: Places all furnishings from your inventory into your current house using a configurable hotkey or slash command.
+## OptionalDependsOn: LibAddonMenu-2.0
+## SavedVariables: DecoDropSavedVariables
+
+DecoDrop.lua
+Bindings.xml
